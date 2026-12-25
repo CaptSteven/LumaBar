@@ -1,0 +1,11 @@
+/build/
+/.build/
+.DS_Store
+*.app/
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.p12
+*.mobileprovision
